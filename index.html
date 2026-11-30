@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071b2b">
+<meta name="description" content="Lise Franc, coach padel et breathwork. Retrouvez ses liens et enregistrez son contact.">
+
+<title>Lise Franc | Padel &amp; Breathwork Coach</title>
+
+<style>
+
+:root{
+  --bg:#061522;
+  --panel:#0c2435;
+  --cyan:#19d8ea;
+  --lime:#d8f65b;
+  --white:#f5fbff;
+  --muted:#a9c1d0;
+  --line:#244252;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  min-height:100vh;
+  padding:18px 14px 22px;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--white);
+  background:radial-gradient(
+    ellipse at 90% 0%,
+    #17475a 0%,
+    transparent 42%
+  ),var(--bg);
+}
+
+.page{
+  max-width:440px;
+  margin:auto;
+}
+
+.card{
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:26px;
+  background:var(--panel);
+  box-shadow:0 20px 55px #0005;
+}
+
+/* PHOTO ET PRESENTATION */
+
+.hero{
+  position:relative;
+  min-height:260px;
+  display:flex;
+  align-items:flex-end;
+  overflow:hidden;
+  background:linear-gradient(115deg,#102c40,#0c475a);
+}
+
+.hero img{
+  position:absolute;
+  inset:0 0 0 auto;
+  width:65%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 37%;
+}
+
+.hero:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(
+      90deg,
+      #0b2233 2%,
+      #0b2233f5 23%,
+      #0b22337a 49%,
+      transparent 79%
+    ),
+    linear-gradient(
+      0deg,
+      #0c2435 0%,
+      transparent 38%
+    );
+  pointer-events:none;
+}
+
+.eyebrow{
+  position:absolute;
+  z-index:1;
+  top:19px;
+  left:20px;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  color:var(--cyan);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1.6px;
+}
+
+.eyebrow:before{
+  content:"";
+  width:7px;
+  height:7px;
+  background:var(--lime);
+  border-radius:50%;
+}
+
+/* LOGO NFC */
+
+.nfc{
+  position:absolute;
+  z-index:2;
+  right:13px;
+  top:13px;
+  display:flex;
+  gap:5px;
+  align-items:center;
+  background:#061522bc;
+  border:1px solid #ffffff26;
+  border-radius:20px;
+  padding:7px 10px;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+.nfc svg{
+  width:17px;
+  height:17px;
+  color:var(--cyan);
+}
+
+.identity{
+  position:relative;
+  z-index:1;
+  padding:0 20px 25px;
+  width:100%;
+}
+
+h1{
+  font-size:clamp(34px,10vw,47px);
+  line-height:.98;
+  letter-spacing:-1.6px;
+  margin:0 0 10px;
+  font-weight:900;
+}
+
+h1 span{
+  display:block;
+  color:var(--white);
+}
+
+h2{
+  font-size:14px;
+  line-height:1.4;
+  margin:0;
+  color:var(--cyan);
+  font-weight:750;
+}
+
+.location{
+  margin-top:11px;
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+/* CONTENU */
+
+.content{
+  padding:0 18px 18px;
+}
+
+.accent{
+  height:3px;
+  width:62px;
+  background:linear-gradient(
+    90deg,var(--lime),var(--cyan)
+  );
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.intro{
+  font-size:13px;
+  line-height:1.55;
+  color:var(--muted);
+  margin:0 0 18px;
+}
+
+/* BOUTONS */
+
+.links{
+  display:grid;
+  gap:10px;
+}
+
+.btn{
+  min-height:64px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px 12px;
+  border:1px solid var(--line);
+  border-radius:15px;
+  text-decoration:none;
+  color:var(--white);
+  background:#102b3e;
+  transition:transform .15s,background .15s;
+}
+
+.btn:hover{
+  background:#173a4f;
+  transform:translateY(-2px);
+}
+
+.btn:active{
+  transform:scale(.98);
+}
+
+.btn:focus-visible,
+.quick:focus-visible{
+  outline:3px solid var(--cyan);
+  outline-offset:3px;
+}
+
+.ico{
+  display:grid;
+  place-items:center;
+  flex:0 0 40px;
+  height:40px;
+  border-radius:11px;
+  background:#1a3b4e;
+  color:var(--cyan);
+}
+
+.ico svg,
+.quick svg{
+  width:22px;
+  height:22px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+.txt{
+  flex:1;
+  min-width:0;
+}
+
+.txt strong{
+  display:block;
+  font-size:14px;
+  line-height:1.25;
+}
+
+.txt small{
+  display:block;
+  margin-top:4px;
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.25;
+}
+
+.arrow{
+  font-size:23px;
+  color:var(--cyan);
+  padding-right:2px;
+}
+
+/* BOUTON CONTACT PRINCIPAL */
+
+.primary{
+  color:#10251c;
+  background:linear-gradient(
+    110deg,#e1f86e,#bce941
+  );
+  border-color:#d8f65b;
+  box-shadow:0 6px 20px #bde94122;
+}
+
+.primary:hover{
+  background:#e5ff83;
+}
+
+.primary .ico{
+  background:#122c2116;
+  color:#10251c;
+}
+
+.primary .txt small,
+.primary .arrow{
+  color:#365126;
+}
+
+/* INSTAGRAM */
+
+.instagram .ico{
+  background:linear-gradient(
+    145deg,#854ee1,#d33b79,#e9a64d
+  );
+  color:white;
+}
+
+/* APPEL DIRECT */
+
+.quick{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  color:var(--cyan);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:700;
+  border-top:1px solid var(--line);
+  margin-top:19px;
+  padding:16px 0 0;
+  min-height:42px;
+}
+
+.quick svg{
+  width:18px;
+  height:18px;
+}
+
+/* PIED DE PAGE */
+
+footer{
+  text-align:center;
+  color:#8ca9ba;
+  font-size:10px;
+  letter-spacing:1.2px;
+  line-height:1.7;
+  padding:15px 0 0;
+}
+
+footer strong{
+  color:var(--cyan);
+  font-weight:700;
+}
+
+/* ADAPTATION MOBILE */
+
+@media(max-width:350px){
+
+  .hero{
+    min-height:240px;
+  }
+
+  .content{
+    padding:0 12px 15px;
+  }
+
+  .identity{
+    padding-left:15px;
+  }
+
+  .txt strong{
+    font-size:13px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+<section class="card" aria-label="Carte de contact de Lise Franc">
+
+  <!-- PHOTO DE PROFIL -->
+
+  <header class="hero">
+
+    <img
+      src="lise-profil.webp"
+      alt="Lise Franc, coach padel et breathwork"
+      width="709"
+      height="910"
+      fetchpriority="high"
+    >
+
+    <div class="eyebrow">
+      COACHING SPORT &amp; BIEN-ÊTRE
+    </div>
+
+    <div class="nfc">
+
+      NFC
+
+      <svg viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="2"
+           stroke-linecap="round"
+           aria-hidden="true">
+
+        <path d="M5 10a3 3 0 0 1 0 4
+                 M10 6a9 9 0 0 1 0 12
+                 M15 2a15 15 0 0 1 0 20"/>
+
+      </svg>
+
+    </div>
+
+    <div class="identity">
+
+      <h1>LISE <span>FRANC</span></h1>
+
+      <h2>Padel &amp; Breathwork Coach</h2>
+
+      <div class="location">
+        Cassis · France
+      </div>
+
+    </div>
+
+  </header>
+
+  <div class="content">
+
+    <div class="accent"></div>
+
+    <p class="intro">
+      Progressez sur le court, reconnectez-vous
+      à votre souffle. Retrouvez mes cours,
+      mes actualités et mes coordonnées.
+    </p>
+
+    <nav class="links" aria-label="Liens de Lise Franc">
+
+      <!-- ENREGISTRER LE CONTACT -->
+
+      <a class="btn primary" href="./lise-franc.vcf">
+
+        <span class="ico">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10" cy="7" r="4"/>
+            <path d="M2 21v-2a7 7 0 0 1 14 0v2
+                     M19 8v6m-3-3h6"/>
+          </svg>
+
+        </span>
+
+        <span class="txt">
+
+          <strong>Enregistrer mon contact</strong>
+
+          <small>Ajouter Lise Franc à vos contacts</small>
+
+        </span>
+
+        <span class="arrow" aria-hidden="true">›</span>
+
+      </a>
+
+      <!-- SUPERPROF -->
+
+      <a class="btn"
+         href="https://www.superprof.fr/lise-franc-eme-francaise-actuellement-150-eme-coach-padel-diplomee-tfp-adultes-enfants-technique-tactique.html"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <span class="ico">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m2 10 10-5 10 5-10 5-10-5Z
+                     m4 2v5c4 3 8 3 12 0v-5
+                     m4-2v7"/>
+          </svg>
+
+        </span>
+
+        <span class="txt">
+
+          <strong>Mes cours sur Superprof</strong>
+
+          <small>Découvrir mon profil et mes cours</small>
+
+        </span>
+
+        <span class="arrow" aria-hidden="true">›</span>
+
+      </a>
+
+      <!-- INSTAGRAM -->
+
+      <a class="btn instagram"
+         href="https://www.instagram.com/lise.padelcoach?cnvx=MWtjeWpvbjRrNDRhYg=="
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <span class="ico">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+
+            <rect x="3" y="3"
+                  width="18" height="18" rx="5"/>
+
+            <circle cx="12" cy="12" r="4"/>
+
+            <path d="M17.5 6.5h.01"
+                  stroke-width="3"/>
+
+          </svg>
+
+        </span>
+
+        <span class="txt">
+
+          <strong>Me suivre sur Instagram</strong>
+
+          <small>@lise.padelcoach</small>
+
+        </span>
+
+        <span class="arrow" aria-hidden="true">›</span>
+
+      </a>
+
+      <!-- CASSIS TENNIS PADEL -->
+
+      <a class="btn"
+         href="https://sp-cassis-tennis-padel.com/equipe-enseignante/"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <span class="ico">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+
+            <ellipse cx="14" cy="9"
+                     rx="6" ry="8"
+                     transform="rotate(35 14 9)"/>
+
+            <path d="m10 15-6 7
+                     m8-15h.01
+                     m4 0h.01
+                     m-6 3h.01
+                     m4 0h.01
+                     m3 2h.01"
+                  stroke-width="2"/>
+
+          </svg>
+
+        </span>
+
+        <span class="txt">
+
+          <strong>Cassis Tennis &amp; Padel</strong>
+
+          <small>Découvrir l’équipe enseignante</small>
+
+        </span>
+
+        <span class="arrow" aria-hidden="true">›</span>
+
+      </a>
+
+    </nav>
+
+    <!-- APPEL TELEPHONIQUE -->
+
+    <a class="quick" href="tel:+33669354417">
+
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+
+        <path d="M22 16.9v3
+                 a2 2 0 0 1-2.2 2
+                 A19.8 19.8 0 0 1 2.1 4.2
+                 2 2 0 0 1 4.1 2h3
+                 a2 2 0 0 1 2 1.7
+                 l.5 3a2 2 0 0 1-.6 2
+                 L7.7 10a16 16 0 0 0 6.3 6.3
+                 l1.3-1.3a2 2 0 0 1 1.7-.5
+                 l3 .5a2 2 0 0 1 1.7 2Z"/>
+
+      </svg>
+
+      06 69 35 44 17
+
+    </a>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <strong>LISE FRANC</strong>
+  · PADEL &amp; BREATHWORK
+
+  <br>
+
+  Carte digitale NFC
+
+</footer>
+
+</main>
+
+</body>
+</html>
